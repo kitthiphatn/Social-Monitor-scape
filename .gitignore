@@ -72,3 +72,18 @@ pnpm-lock.yaml
 uploads/
 downloads/
 data/
+
+# FFmpeg binaries (too large for GitHub)
+backend/ffmpeg.exe
+backend/ffplay.exe
+backend/ffprobe.exe
+ffmpeg.exe
+ffplay.exe
+ffprobe.exe
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+backend/public/IG/*/video.mp4

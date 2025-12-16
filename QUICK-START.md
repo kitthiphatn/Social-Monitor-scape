@@ -4,6 +4,23 @@
 
 ---
 
+## 📋 ความต้องการของระบบ
+
+### FFmpeg (จำเป็น)
+โปรเจคนี้ต้องการ FFmpeg สำหรับการประมวลผลวิดีโอ
+
+**วิธีติดตั้ง:**
+1. ดาวน์โหลด FFmpeg จาก: https://www.gyan.dev/ffmpeg/builds/
+2. แตกไฟล์และคัดลอก `ffmpeg.exe`, `ffplay.exe`, `ffprobe.exe`
+3. วางไฟล์ทั้ง 3 ไว้ในโฟลเดอร์ `backend/`
+
+**หรือใช้คำสั่ง (ถ้ามี Chocolatey):**
+```bash
+choco install ffmpeg
+```
+
+---
+
 ## 🎯 เริ่มต้นด่วน
 
 ### 1️⃣ เปิด MongoDB
