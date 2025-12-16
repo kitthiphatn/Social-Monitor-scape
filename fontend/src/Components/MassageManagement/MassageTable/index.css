@@ -1,0 +1,17 @@
+.row-active {
+  width: 80px;
+}
+.name {
+  width: 250px;
+}
+.type,
+.massageType {
+  width: 100px;
+}
+.index {
+  width: 50px;
+}
+.data-table-content {
+  max-block-size: 100px;
+  overflow: auto;
+}

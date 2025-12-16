@@ -1,0 +1,8 @@
+.user-manage-container {
+  display: grid;
+}
+
+.add-user-container {
+    display: flex;
+    justify-content: end;
+}

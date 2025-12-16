@@ -1,0 +1,34 @@
+.clear-invalid-btn {
+  margin-right: 5px;
+}
+
+.action-link-container {
+  text-align: center;
+}
+.facebook-page-target-table {
+  margin-top: 4px;
+  max-height: 350px;
+  min-height: 350px;
+  overflow: auto;
+}
+.th-platform {
+  max-width: 120px;
+}
+.th-status {
+  width: 100px;
+}
+.th-type {
+  min-width: 200px;
+}
+.th-name {
+  max-width: 200px;
+}
+.countContent {
+  width: 100px;
+}
+.th-platform {
+  width: 150px;
+}
+.btn-outline-success {
+  cursor: pointer;
+}

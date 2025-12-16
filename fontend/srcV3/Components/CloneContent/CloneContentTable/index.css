@@ -1,0 +1,14 @@
+.invalid-account {
+  background-color: #ffb2b2;
+}
+.msg-table-content {
+  max-block-size: 100px;
+  overflow: auto;
+}
+.source-table-content {
+  /* max-block-size: 100px; */
+  overflow: auto;
+}
+.contentType {
+  inline-size: 80px;
+}

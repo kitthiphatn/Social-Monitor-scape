@@ -1,0 +1,16 @@
+.row-active {
+  width: 80px;
+}
+.name {
+  width: 200px;
+}
+.member {
+  width: 60px;
+}
+.tier,
+.type {
+  width: 100px;
+}
+.index {
+  width: 30px;
+}

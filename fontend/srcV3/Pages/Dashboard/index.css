@@ -1,0 +1,17 @@
+.card-container {
+  display: flex;
+}
+.row-card-container {
+  justify-content: center;
+}
+.card {
+  margin: 5px;
+}
+.card-img-top {
+  width: auto;
+  height: 190px;
+}
+.card-col {
+  padding: 0px !important;
+  max-width: 18em !important;
+}

@@ -1,0 +1,16 @@
+.row-active {
+  width: 80px;
+}
+.group {
+  width: 120px;
+}
+.name {
+  width: 450px;
+}
+.index {
+  width: 50px;
+}
+.data-table-action {
+  max-block-size: 100px;
+  overflow: auto;
+}

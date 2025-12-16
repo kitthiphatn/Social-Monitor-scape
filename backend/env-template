@@ -1,0 +1,4 @@
+PORT=8080
+DB=mongodb://127.0.0.1:27017/sm
+executablePath=C:/Program Files/Google/Chrome/Application/chrome.exe
+concurrencyLimit=2

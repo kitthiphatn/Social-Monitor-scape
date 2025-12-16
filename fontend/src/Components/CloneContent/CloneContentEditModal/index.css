@@ -1,0 +1,23 @@
+.open-browser {
+  margin-top: 5px;
+}
+.open-browser-like {
+  margin-top: 5px;
+  padding-left: 0px;
+  font-size: large;
+}
+.get-xs-cookie {
+  margin-left: -7px;
+}
+.get-xs-btn {
+  cursor: pointer;
+  color: #0d6efd;
+  margin-left: 5px;
+}
+.preview-btn {
+  cursor: pointer;
+  margin-left: 2px;
+}
+.preview-play {
+  color: #37b437;
+}

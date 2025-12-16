@@ -1,0 +1,35 @@
+.management-container {
+  display: flex;
+  float: right;
+  margin-bottom: 15px;
+}
+
+.btn-export {
+  margin-left: 5px;
+}
+
+.clear-invalid-btn {
+  margin-right: 5px;
+}
+
+.add-user-container {
+  display: flex;
+  justify-content: end;
+}
+.action-link-container {
+  text-align: center;
+}
+.page-container {
+  display: flex;
+  justify-content: space-between;
+}
+.name {
+  width: 18em;
+}
+td {
+  max-width: 18em;
+  overflow: hidden;
+}
+.detail {
+  width: 150px;
+}

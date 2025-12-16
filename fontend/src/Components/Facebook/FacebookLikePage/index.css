@@ -1,0 +1,10 @@
+.footer {
+    justify-content: end;
+}
+.col-footer {
+    justify-content: end;
+    display: flex;
+}
+.btn-secondary {
+    margin-right: 5px;
+}

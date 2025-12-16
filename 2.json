@@ -1,0 +1,24 @@
+{
+  "_id": {
+    "$oid": "68bec1e5a8ed8695af2e7604"
+  },
+  "userName": "admin",
+  "password": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3",
+  "role": "system",
+  "fullName": "XXX XXXX",
+  "rankAbbrName": "-",
+  "email": "xxxx@xxxx.xxx",
+  "unit": "-",
+  "isPasswordDefault": true,
+  "createdAt": {
+    "$date": "2025-09-08T11:45:41.608Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-10T05:57:51.425Z"
+  },
+  "__v": 0,
+  "token": "Q8MHojk8QYFdk6cN",
+  "tokenExpiredAt": {
+    "$date": "2025-10-10T05:57:51.424Z"
+  }
+}

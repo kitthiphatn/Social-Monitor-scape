@@ -1,0 +1,23 @@
+.management-container {
+  display: flex;
+  float: right;
+  margin-bottom: 15px;
+}
+
+.clear-invalid-btn {
+  margin-right: 5px;
+}
+
+.add-user-container {
+  display: flex;
+  justify-content: end;
+}
+.action-link-container {
+  text-align: center;
+}
+.data-list-btn {
+  margin-right: 3px;
+}
+.join-btn {
+  margin-left: 3px;
+}

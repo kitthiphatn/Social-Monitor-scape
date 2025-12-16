@@ -1,0 +1,28 @@
+.facebook-action-table {
+    overflow: auto;
+    display: block;
+}
+
+.th-index  {
+    width: 5% !important;
+}
+.th-type  {
+    width: 5% !important;
+}
+.th-group  {
+    width: 5% !important;
+}
+.th-msg {
+    width: 35% !important;
+}
+.th-link {
+    width: 35% !important;
+}
+.th-sum  {
+    width: 10% !important;
+}
+
+.sum-text {
+    justify-content: center;
+    display: flex;
+}
