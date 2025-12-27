@@ -86,4 +86,5 @@ ffprobe.exe
 *.avi
 *.mov
 *.mkv
-backend/public/IG/*/video.mp4
+backend/public/IG/
+backend/public/IG/**/*
